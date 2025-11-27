@@ -1,0 +1,1742 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 100%;
+    float: left;
+    background-color: black;
+    padding: 12px 30px;
+    font-family: "Jost", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.header .boxs {
+    width: 50%;
+    float: left;
+}
+
+.header .boxs .box {
+    width: 100%;
+    float: left;
+}
+
+.header .boxs .box .logo {
+    width: 50%;
+    float: left;
+    padding-top: 4px;
+}
+
+.header .boxs .box .logo img {
+    width: 55%;
+    cursor: pointer;
+}
+
+.header .boxs .box .text {
+    width: 50%;
+    float: left;
+}
+
+.header .boxs .box .text input {
+    width: 280px;
+    height: 45px;
+    padding-left: 10px;
+    font-size: 15px;
+    color: #c4c4c4;
+    border: 1px solid #ffffff;
+    border-radius: 19px;
+    position: relative;
+    background-color: transparent;
+}
+
+.header .boxs .box .text img {
+    position: absolute;
+    height: 22px;
+    width: 22px;
+    top: 23px;
+    left: 560px;
+    cursor: pointer;
+
+}
+
+.header .boxs .menu {
+    width: 100%;
+    float: left;
+    padding-top: 8px;
+}
+
+.header .boxs .menu li {
+    display: inline;
+    margin-left: 24px;
+}
+
+.header .boxs .menu li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.header .boxs .menu li a:hover {
+    color: #fd000c;
+}
+
+.header .boxs .menu li a img {
+    height: 17px;
+}
+
+.banner {
+    width: 100%;
+    float: left;
+    background-image: url(../image/Untitled-3.jpg);
+    font-family: "Nunito", serif;
+}
+
+.banner .ban {
+    width: 100%;
+    float: left;
+    background: linear-gradient(35deg, rgb(255 255 255 / 80%) 0%, rgb(255 0 0 / 83%) 100%);
+}
+
+.banner .boxs {
+    width: 50%;
+    float: left;
+    padding-left: 30px;
+    padding-top: 60px;
+}
+
+.banner .boxs .box {
+    width: 100%;
+    float: left;
+}
+
+.banner .boxs .box h3 {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.banner .boxs .box .play {
+    width: 100%;
+    float: left;
+    margin-top: 30px;
+}
+
+.banner .boxs .box .play .but {
+    width: auto;
+    display: inline-block;
+}
+
+
+.banner .boxs .box h1 {
+    font-size: 49px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 25px;
+    max-width: 450px;
+}
+
+.banner .boxs .box button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 180px;
+    height: 60px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 550;
+    float: left;
+}
+
+.banner .boxs .box button:hover {
+    background-color: white;
+    color: red;
+}
+
+.banner .boxs .box img {
+    color: red;
+    height: 50px;
+    margin-left: 45px;
+    margin-top: 6px;
+    width: 50px;
+}
+
+.banner .boxs .box h4 {
+    display: inline-block;
+    max-width: 89px;
+    text-align: center;
+    vertical-align: super;
+}
+
+.banner .boxs .box h2 {
+    font-size: 27px;
+    font-weight: 400;
+    display: inline-block;
+    vertical-align: super;
+}
+
+.banner .boxs .box .down {
+    margin-bottom: 80px;
+    margin-top: 60px;
+    float: left;
+}
+
+.banner .boxs .box .scroll {
+    float: left;
+    margin-top: 60px;
+    margin-left: 20px;
+}
+
+.banner .boxs .box .scroll img {
+    color: white;
+    background-color: red;
+    border-radius: 50px;
+    width: 41px;
+    height: 41px;
+    cursor: pointer;
+    padding: 10px;
+    margin-top: 0;
+    margin-left: 0;
+
+}
+
+.banner .boxs .box .down img:hover {
+    background-color: black;
+}
+
+.banner .boxx {
+    width: 50%;
+    float: left;
+    padding: 30px;
+}
+
+.banner .boxx .box {
+    width: 100%;
+    float: left;
+    margin-top: 50px;
+}
+
+.banner .boxx .box img {
+    width: 100%;
+
+}
+
+.banner2 {
+    width: 100%;
+    float: left;
+    padding: 30px;
+    font-family: "Jost", serif;
+    font-style: normal;
+}
+
+.banner2 .boxs {
+    width: 33.33%;
+    float: left;
+}
+
+.banner2 .boxs .box {
+    width: 100%;
+    float: left;
+    border-right: 2px solid black;
+}
+
+.banner2 .boxs .box .logo {
+    width: 20%;
+    float: left;
+    margin-left: 29px;
+}
+
+.banner2 .boxs .box .logo img {
+    width: 60%;
+    float: left;
+    margin-top: 20px;
+
+}
+
+.banner2 .boxs .box .text {
+    width: 72%;
+    float: right;
+    padding-right: 85px;
+
+
+}
+
+.banner2 .boxs .box h1 {
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.banner2 .boxs .box h1:hover {
+    color: red;
+}
+
+.banner2 .boxs .box p {
+    color: #4c4c4c;
+    max-width: 348px;
+    margin-top: 8px;
+    font-size: 17px;
+}
+
+.banner3 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-color: #f2f1f1;
+    padding: 15px;
+}
+
+.banner3 .service {
+    width: 100%;
+    float: left;
+}
+
+.banner3 h1 {
+    display: inline-block;
+    margin-left: 15px;
+    font-size: 35px;
+    margin-top: 23px;
+}
+
+.banner3 h1 span {
+    color: red;
+}
+
+.banner3 button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 160px;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 30px;
+    float: right;
+    margin-right: 15px;
+}
+
+.banner3 button:hover {
+    background-color: black;
+}
+
+.banner3 .boxs {
+    width: 25%;
+    float: left;
+    padding: 15px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.banner3 .boxs .box {
+    width: 100%;
+    float: left;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 0px 4px 1px black;
+    cursor: pointer;
+}
+
+.banner3 .boxs .box:hover {
+    box-shadow: 0px 0px 4px 1px red;
+}
+
+.banner3 .boxs .box .pic {
+    width: 100%;
+    float: left;
+
+}
+
+.banner3 .boxs .box .pic img {
+    width: 100%;
+    float: left;
+    height: 330px;
+
+}
+
+.banner3 .boxs .box .text {
+    width: 100%;
+    float: left;
+    position: absolute;
+    text-align: center;
+}
+
+.banner3 .boxs .box .black {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #00000040;
+    opacity: 0;
+}
+
+.banner3 .boxs .box .text h2 {
+    color: white;
+    font-size: 20px;
+    margin-left: 16px;
+    margin-right: 16px;
+    line-height: 1.3;
+    position: absolute;
+    top: 250px;
+    transition: 0.5s;
+    opacity: 1;
+    cursor: pointer;
+}
+
+.banner3 .boxs .box .text h2:hover {
+    color: red;
+}
+
+.photo {
+    width: 100%;
+    float: left;
+    position: relative;
+    background-color: #f2f1f1;
+}
+
+.photo .pic {
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+}
+
+.photo .pic img {
+    width: 100%;
+    object-fit: cover;
+    height: 500px;
+}
+
+.photo .aaa {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.photo .aaa img {
+    height: 80px;
+    cursor: pointer;
+    width: 80px;
+}
+
+.banner4 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    margin-top: 20px;
+}
+
+.banner4 .boxs {
+    width: 70%;
+    float: left;
+    padding: 30px;
+}
+
+.banner4 .boxs .box {
+    width: 100%;
+    float: left;
+    margin-top: 50px;
+}
+
+.banner4 .boxs .box h1 {
+    font-size: 42px;
+    max-width: 555px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.banner4 .boxs .box h1 span {
+    color: red;
+}
+
+.banner4 .boxs .box p {
+    font-size: 20px;
+    font-weight: 500;
+    color: #797a79;
+    max-width: 741px;
+    line-height: 1.9;
+}
+
+.banner4 .boxs .box button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 160px;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 35px;
+}
+
+.banner4 .boxs .box button:hover {
+    background-color: black;
+}
+
+.banner4 .boxx {
+    width: 30%;
+    float: left;
+    text-align: center;
+    padding: 30px;
+}
+
+.banner4 .boxx .box {
+    width: 80%;
+    float: left;
+    background-color: red;
+    margin-top: 20px;
+    height: 150px;
+    margin-left: 62px;
+    position: relative;
+}
+
+.banner4 .boxx .box h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 2;
+    margin-top: 26px;
+}
+
+.banner4 .boxx .box .pic {
+    float: left;
+    position: absolute;
+    background-color: red;
+    border-radius: 50px;
+    height: 55px;
+    width: 55px;
+    top: 50px;
+    left: -27px;
+}
+
+.banner4 .boxx .box img {
+    width: 80%;
+    padding-top: 5px;
+}
+
+.banner5 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-color: #faf7f7;
+}
+
+.banner5 .boxs {
+    width: 33.33%;
+    float: left;
+    padding: 20px;
+}
+
+.banner5 .boxs .box {
+    width: 100%;
+    float: left;
+    height: 300px;
+    overflow: hidden;
+    /* box-shadow: 0px 0px 4px 1px black; */
+    position: relative;
+}
+
+.banner5 .boxs .box:hover {
+    box-shadow: 0px 0px 4px 1px red;
+}
+
+.banner5 .boxs .box h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+.banner5 .boxs .box h1 span {
+    color: red;
+}
+
+.banner5 .boxs .box p {
+    color: #797a79;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 2;
+    max-width: 261px;
+    margin-left: 20px;
+}
+
+.banner5 .boxs .box button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 160px;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 35px;
+    margin-left: 20px;
+}
+
+.banner5 .boxs .box button:hover {
+    background-color: black;
+}
+
+.banner5 .boxs .box img {
+    width: 100%;
+}
+
+.banner5 .boxs .box .ban button {
+    background-color: white;
+    border: none;
+    color: black;
+    width: 200px;
+    height: 50px;
+    font-size: 18px;
+    position: absolute;
+    top: 203px;
+    left: 70px;
+    /* opacity: 0;
+    transition: 0.5s; */
+}
+
+/* .banner5 .boxs .box:hover .ban button {
+    opacity: 1;
+    top: 198px;
+} */
+
+.banner5 .boxs .box .ban button:hover {
+    background-color: red;
+    color: white;
+}
+
+.banner6 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-color: #faf7f7;
+}
+
+.banner6 .boxs {
+    width: 33.33%;
+    float: left;
+    padding: 20px;
+}
+
+.banner6 .boxs .box {
+    width: 100%;
+    float: left;
+    position: relative;
+    overflow: hidden;
+    background-color: #eaeaea;
+}
+
+.banner6 .boxs .box h1 {
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-top: 30px;
+    line-height: 1.2;
+    max-width: 300px;
+    margin-left: 20px;
+
+}
+
+.banner6 .boxs .box h1 span {
+    color: red;
+}
+
+.banner6 .boxs .box p {
+    color: #797a79;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 2;
+    max-width: 261px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+
+}
+
+.banner6 .boxs .box h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.banner6 .boxs .box h3 span {
+    background: white;
+    width: 70px;
+    height: 20px;
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+.banner6 .boxs .box h3 .circle {
+    color: black;
+    background-color: black;
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    top: 285px;
+    left: 119px;
+}
+
+.banner6 .boxs .box img {
+    width: 100%;
+    height: 180px;
+
+}
+
+.banner6 .boxs .box .red {
+    width: 100%;
+    float: left;
+    background-color: red;
+    padding: 20px;
+}
+
+.banner6 .boxs .box .red h1 {
+    margin-left: 0;
+    margin-top: 26px;
+    color: white;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.banner6 .boxs .box .red h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.banner6 .boxs .box .red h3 {
+    margin-left: 0;
+    color: black;
+    font-size: 25px;
+    background-color: white;
+    padding: 5px;
+    padding-left: 21px;
+    margin-bottom: 25px;
+    clip-path: polygon(0 0, 57% 0, 69% 100%, 0% 100%)
+}
+
+.banner6 .boxs .box .red li {
+    display: block;
+}
+
+.banner6 .boxs .box .red li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 2.5;
+}
+
+.banner6 .boxs .box .red button {
+    background-color: white;
+    border: none;
+    color: black;
+    width: 100%;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.banner6 .boxs .box .red button:hover {
+    background-color: black;
+    color: white;
+}
+
+.banner7 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-color: #faf7f7;
+}
+
+.banner7 .boxs {
+    width: 35%;
+    float: left;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+
+.banner7 .boxs .box {
+    width: 100%;
+    float: left;
+}
+
+.banner7 .boxs .box h1 {
+    font-size: 35px;
+    max-width: 260px;
+    line-height: 1.2;
+    margin-top: 30px;
+}
+
+.banner7 .boxs .box h1 span {
+    color: red;
+}
+
+.banner7 .boxs .box p {
+    margin-top: 10px;
+    line-height: 1.5;
+    font-size: 17px;
+    max-width: 338px;
+}
+.banner7 .main  {
+    width: 65%;
+    float: left;
+
+
+}
+
+
+.banner7 .main .webs {
+    width: 65%;
+    float: left;
+    padding-top: 50px;
+
+}
+
+.banner7 .main .webs .web {
+    width: 100%;
+    float: left;
+}
+
+.banner7 .main .webs .web .pic {
+    width: 10%;
+    float: left;
+}
+
+.banner7 .main .webs .web .pic img {
+    width: 80%;
+    border-radius: 50px;
+    height: 65px;
+}
+
+.banner7 .main .webs .web .text {
+    width: 90%;
+    float: left;
+    position: relative;
+}
+
+.banner7 .main .webs .web .text h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.banner7 .main .webs .web .text h3 {
+    color: red;
+    font-size: 15px;
+}
+
+.banner7 .main .webs .web .text h4 {
+    color: red;
+}
+
+.banner7 .main .webs .web .text p {
+    line-height: 1.5;
+    font-size: 17px;
+    max-width: 338px;
+    margin-top: 20px;
+
+}
+
+.banner7 .main .webs .web .text .fa {
+    position: absolute;
+    top: 10px;
+    left: 655px;
+    font-size: 65px;
+    color: red;
+}
+
+.main .slick-dots li {
+    top: 15px;
+    left: -62px;
+    margin: 0 -1px;
+}
+
+.main .slick-dots li button {
+    height: 10px;
+    width: 10px;
+    background-color: rgb(177, 177, 177);
+    border-radius: 50px;
+    top: 10px;
+}
+
+.main .slick-dots li.slick-active button {
+    background-color: red !important;
+
+}
+
+.main .slick-dots li button:before {
+    display: none;
+}
+
+.main .slick-next:before {
+    content: '\f105';
+    font-family: "fontawesome";
+    color: white;
+    font-size: 36px;
+}
+
+.main .slick-next {
+    top: 20px;
+    left: 730px;
+    background: none;
+    z-index: 9;
+    width: 40px;
+    height: 40px;
+    background-color: black;
+}
+
+.main .slick-prev:before {
+    content: '\f104';
+    font-family: "fontawesome";
+    color: white;
+    font-size: 36px;
+}
+
+.main .slick-prev {
+    top: 20px;
+    left: 670px;
+    background: none;
+    z-index: 9;
+    width: 40px;
+    height: 40px;
+    background-color: red;
+}
+
+.banner8 {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-color: #faf7f7;
+}
+
+.banner8 .boxs {
+    width: 35%;
+    float: left;
+    padding: 20px;
+}
+
+.banner8 .boxs .box {
+    width: 100%;
+    float: left;
+}
+
+.banner8 .boxs .box h1 {
+    margin-top: 30px;
+    max-width: 270px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.banner8 .boxs .box h1 span {
+    color: red;
+}
+
+.banner8 .boxs .box p {
+    color: #797a79;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 2.5;
+    max-width: 285px;
+    margin-bottom: 33px;
+}
+
+.banner8 .boxs .box p a {
+    color: red;
+}
+
+.banner8 .boxs .box img {
+    width: 100%;
+    height: 250px;
+}
+
+.banner8 .for {
+    width: 65%;
+    float: left;
+    padding-top: 45px;
+}
+
+.banner8 .for .form {
+    width: 100%;
+    float: left;
+    position: relative;
+}
+
+.banner8 .for .form .firstname {
+    margin-left: 30px;
+    width: 43%;
+    padding: 12px;
+    margin-top: 20px;
+    border: 1px solid #cccc;
+}
+
+.firstname:focus {
+    outline: 1px solid red !important;
+}
+
+.banner8 .for .form select {
+    width: 43%;
+    height: 42px;
+    margin-top: 20px;
+    margin-left: 30px;
+    padding-left: 10px;
+    border: 1px solid #cccc;
+}
+
+select:focus {
+    outline: 1px solid red !important;
+}
+
+.banner8 .for .form .area {
+    margin-top: 20px;
+    margin-left: 30px;
+    padding-left: 22px;
+    padding-top: 19px;
+    border: 1px solid #cccc;
+}
+
+.area:focus {
+    outline: 1px solid red !important;
+}
+
+
+.banner8 .for .form .check {
+    position: absolute;
+    left: 30px;
+}
+
+.banner8 .for .form p {
+    margin-left: 50px;
+    margin-top: -4px;
+}
+
+.banner8 .for .form p span {
+    color: red;
+}
+
+.banner8 .for .form button {
+    background-color: red;
+    border: none;
+    color: white;
+    width: 160px;
+    height: 50px;
+    font-size: 16px;
+    margin-top: 35px;
+    margin-left: 33px;
+}
+
+.banner8 .for .form button:hover {
+    background-color: black;
+}
+
+.footbox {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-image: url(../image/21.jpg);
+}
+
+.footbox .footer {
+    width: 100%;
+    float: left;
+    background-color: #000000c2;
+    padding: 60px;
+}
+
+.footbox .footer .recs {
+    width: 25%;
+    float: left;
+}
+
+.footbox .footer .recs .rec {
+    width: 100%;
+    float: left;
+}
+
+.footbox .footer .recs .rec p {
+    color: #7e7e7e;
+    line-height: 2.3;
+    font-size: 18px;
+    max-width: 247px;
+    font-weight: 700;
+}
+
+.footbox .footer .recs .rec .fa {
+    background-color: white;
+    font-size: 25px;
+    padding-top: 17px;
+    width: 57px;
+    height: 57px;
+    margin-top: 25px;
+    margin-bottom: 60px;
+    text-align: center;
+
+}
+
+.footbox .footer .recs .rec .fa:hover {
+    background-color: red;
+    color: white;
+}
+
+.footbox .footer .recs .rec h3 {
+    color: white;
+    padding-left: 40px;
+    margin-top: 7px;
+    font-size: 20px;
+
+}
+
+.footbox .footer .recs .rec li {
+    width: 100%;
+    float: left;
+    list-style: none;
+    line-height: 30px;
+    margin-top: 10px;
+}
+
+.footbox .footer .recs .rec li a {
+    color: #7e7e7e;
+    text-decoration: none;
+    padding-left: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.5s;
+}
+
+.footbox .footer .recs .rec li a:hover {
+    color: red;
+    padding-left: 50px;
+}
+
+.last {
+    text-align: center;
+    width: 100%;
+    float: left;
+    border-top: 1px solid #fff;
+    margin-top: 10px;
+}
+
+.last p {
+    color: #7e7e7e;
+    margin-top: 30px;
+}
+
+.last span {
+    color: red;
+    cursor: pointer;
+}
+
+.last span:hover {
+    border-bottom: 1px solid red;
+}
+
+.removeborder {
+    border: none !important;
+}
+
+
+
+.poster {
+    width: 100%;
+    float: left;
+    font-family: "Nunito", serif;
+    background-image: url(../image/s-img.png);
+    position: relative;
+}
+
+.poster .black {
+    width: 100%;
+    float: left;
+    background-color: #000000ad;
+}
+
+.poster .pic {
+    width: 50%;
+    float: right;
+}
+
+.poster .pic img {
+    width: 55%;
+    margin-left: 200px;
+    margin-bottom: 50px;
+    margin-top: 40px;
+}
+.poster .text{
+    float: left;
+    position: absolute;
+    top: 165px;
+    left: 511px;
+}
+.poster .text h1{
+    color: white;
+    display: inline-block;
+}
+
+.poster1{
+    width: 100;
+    float: left;
+    text-align: center;
+    font-family: "Nunito", serif;
+}
+.poster1 .word{
+    width: 100%;
+    float: left;
+    margin-bottom: 55px;
+    margin-top: 80px;
+}
+.poster1 .word h4{
+    color: red;
+    font-size: 25px;
+    font-weight: 500;
+}
+.poster1 .word h1{
+    font-size: 43px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    margin-top: 5px;
+    font-family: "Jost", serif;
+}
+.poster1 .word p{
+    color: #777676;
+    padding: 0px 222px;
+    line-height: 1.5;
+}
+.poster1 .main{
+    width: 100%;
+    float: left;
+    padding: 0px 12px;
+    margin-bottom: 50px;
+}
+.poster1 .boxs{
+    width: 33.3%;
+    float: left;
+    padding: 18px;
+}
+.poster1 .boxs .box{
+    width: 100%;
+    float: left;
+    font-family: "Jost", serif;
+    box-shadow: 1px 1px 4px 0px black;
+    background-color: white;
+}
+.poster1 .boxs .box:hover{
+    box-shadow: 1px 1px 4px 0px red;
+}
+.poster1 .boxs .box .pic{
+    width: 100%;
+    float: left;
+    overflow: hidden;
+    transition: 0.5s;
+    height: 270px;
+}
+.poster1 .boxs .box .pic:hover img{
+    transform: scale(1.2);
+}
+.poster1 .boxs .box .pic img{
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.poster1 .boxs .box h1{
+    float: left;
+    font-size: 23px;
+    font-weight: 500;
+    padding: 20px 70px;
+    text-align: center;
+    line-height: 1.2;
+}
+.poster1 .boxs .box p{
+    color: #8e8c8c;
+    font-size: 18px;
+    padding: 0 24px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+
+
+.poster2{
+    width: 100%;
+    float: left;
+    text-align: center;
+    font-family: "Nunito", serif;
+    background-color: #eae7e7;
+}
+.poster2 .word{
+    width: 100%;
+    float: left;
+    margin-bottom: 55px;
+    margin-top: 80px;
+}
+.poster2 .word h4{
+    color: red;
+    font-size: 25px;
+    font-weight: 500;
+}
+.poster2 .word h1{
+    font-size: 43px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    margin-top: 5px;
+    font-family: "Jost", serif;
+}
+.poster2 .word p{
+    color: #777676;
+    padding: 0px 222px;
+    line-height: 1.5;
+}
+.poster2 .main{
+    width: 100%;
+    float: left;
+    padding: 0px 10px;
+    margin-bottom: 40px;
+}
+.poster2 .boxs{
+    width: 25%;
+    float: left;
+    padding: 20px;
+}
+.poster2 .boxs .box{
+    width: 100%;
+    float: left;
+    font-family: "Jost", serif;
+    box-shadow: 1px 1px 4px 0px black;
+    background-color: white;
+}
+.poster2 .boxs .box:hover{
+    box-shadow: 1px 1px 4px 0px red;
+}
+.poster2 .boxs .box img{
+    width: 100%;
+    height: 250px;
+}
+.poster2 .boxs .box h1{
+    font-size: 23px;
+    font-weight: 500;
+    padding: 20px 60px;
+    text-align: center;
+    line-height: 1.2;
+}
+.poster2 .boxs .box p{
+    color: #595959;
+    font-size: 16px;
+    padding: 0 29px;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.poster3{
+    width: 100%;
+    float: left;
+    padding: 30px 15px;
+    background-color: white;
+    font-family: "Jost", serif;
+}
+.poster3 .boxs{
+    width: 25%;
+    float: left;
+    padding: 15px;
+    background-color: white;
+}
+.poster3 .boxs .box{
+    width: 100%;
+    float: left;
+    background-color: #ebebeb;
+    text-align: center;
+    box-shadow: 2px 2px 4px 0px #4a4a4a;
+    padding: 0px 50px;
+}
+.poster3 .boxs .box:hover{
+    box-shadow: 2px 2px 4px 0px red;
+}
+.poster3 .boxs .box h1{
+    color: black;
+    font-size: 45px;
+    padding-top: 35px;
+    padding-bottom: 20px;
+}
+.poster3 .boxs .box p{
+    color: black;
+    font-size: 20px;
+    padding-top: 20px;
+    padding-bottom: 35px;
+    border-top: 1px solid black;
+}
+
+
+.banner10{
+    width: 100%;
+    float: left;
+    position: relative;
+}
+.banner10 img{
+    width: 100%;
+
+}
+.banner10 .text{
+    float: left;
+    position: absolute;
+    font-family: "Jost", serif;
+    top: 50px;
+    left: 661px;
+}
+.banner10 .text h3{
+    color: white;
+    font-size: 28px;
+    font-weight: 500;
+}
+.banner10 .text h1{
+    color: white;
+    font-size: 45px;
+    line-height: 1.2;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.banner11{
+    width: 100%;
+    float: left;
+    font-family: "Jost", serif;
+    position: relative;
+    padding: 20px;
+}
+.banner11 .boxs{
+    width: 33.33%;
+    float: left;
+    padding: 10px;
+}
+.banner11 .boxs .box{
+    width: 100%;
+    float: left;
+    position: relative;
+    height: 230px;
+}
+.banner11 .boxs .box .pic{
+    width: 100%;
+    float: left;
+}
+.banner11 .boxs .box .pic img{
+    width: 100%;
+    object-fit: cover;
+    height: 230px;
+}
+.banner11 .boxs .box .text{
+    float: left;
+    position: absolute;
+    top: 40px;
+    left: 260px
+}
+.banner11 .boxs .box .text h1{
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+}
+.banner11 .boxs .box .text h2{
+    color: white;
+    font-size: 19px;
+    font-weight: 400;
+    max-width: 142px;
+    margin-bottom: 20px;
+    margin-top: 7px;
+    line-height: 1.2;
+}
+.banner11 .boxs .box .text button{
+    background-color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 12px;
+}
+.banner11 .boxs .box .text button:hover{
+    background-color: red;
+    color: white;
+}
+
+
+.main{
+    width: 100%;
+    float: left;
+    font-family: "Jost", serif;
+}
+.main .left{
+    width: 25%;
+    float: left;
+    padding: 30px;
+}
+.main .left .racs{
+    width: 100%;
+    float: left;
+    background-color: #f0f0f0;
+    padding-left: 10px;
+    height: 618px;
+}
+
+.main .left .racs h1{
+    display: inline-block;
+    font-weight: 400;
+    font-size: 30px;
+    margin-top: 15px;
+}
+.main .left .racs i.fa{
+    margin-left: 130px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.main .left .racs img{
+    height: 15px;
+    cursor: pointer;
+}
+.main .left .racs h2{
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 400;
+    margin-left: 5px;
+    margin-right: 170px;
+    margin-top: 5px;
+}
+.main .left .racs span{
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    background-color: red;
+    border-radius: 50px;
+    margin-top: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.main .left .racs span.a{
+    background-color: aqua;
+}
+.main .left .racs span.b{
+    background: blue;
+}
+.main .left .racs span.c{
+    background: chartreuse;
+}
+.main .left .racs span.d{
+    background: darkcyan;
+}
+.main .left .racs span.e{
+    background: wheat;
+    margin-right: 110px;
+}
+.main .left .racs span.f{
+    background: firebrick;
+}
+.main .left .racs span.g{
+    background: gold;
+}
+.main .left .racs span.h{
+    background: hotpink;
+}
+.main .left .racs span.i{
+    background: indigo;
+}
+.main .left .racs span.j{
+    background: palevioletred;
+}
+.main .left .racs h3{
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+.main .left .racs .max img{
+    height: 16px;
+    margin-top: 5px;
+    margin-left: 20px;
+}
+.main .left .racs select{
+    border: none;
+    background-color: transparent;
+    margin-left: -3px;
+    margin-right: 21px;
+    margin-top: 15px;
+
+}
+.main .left .racs h4{
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 10px;
+    display: inline-block;
+}
+.main .left .racs .byy{
+    display: inline-block;
+    margin-left: 5px;
+    margin-right: 50px;
+}
+.main .right {
+    width: 75%;
+    float: right;
+}
+.main .right .boxs{
+    width: 100%;
+    float: left;
+}
+.main .right .boxs .box{
+    width: 33.33%;
+    float: left;
+    padding: 30px;
+}
+.main .right .boxs .box .b{
+    width: 100%;
+    float: left;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+.main .right .boxs .box .b .pic{
+    width: 100%;
+    height: 155px;
+    margin: auto;
+    text-align: center;
+    display: inline-block;
+    padding: 8px
+}
+.main .right .boxs .box .b .pic img{
+    width: 60%;
+    object-fit: contain;
+    height: 143px;
+}
+.main .right .boxs .box .b .text{
+    width: 100%;
+    float: left;
+}
+.main .right .boxs .box .b .text h4{
+    color: gold;
+    font-size: 20px;
+}
+.main .right .boxs .box .b .text h1{
+    font-size: 18px;
+    font-weight: 400;
+}
+.main .right .boxs .box .b .text p{
+    margin-top: 3px;
+    font-size: 15px;
+    font-weight: 300;
+}
+.main .right .boxs .box .b .text p span{
+    color: #3a3a3a;
+}
+.main .right .boxs .box .b .text ul{
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+.main .right .boxs .box .b .text li{
+    list-style: none;
+    display: inline;
+    margin-left: 10px;
+
+}
+.main .right .boxs .box .b .text li a{
+    color: black;
+}
+.main .right .boxs .box .b .text li a .fa:hover{
+    color: red;
+}
+
+.banner13{
+    width: 100%;
+    float: left;
+    padding: 0px 30px;
+    font-family: "Jost", serif;
+    position: relative;
+}
+
+.banner13 .pic{
+    width: 100%;
+    float: left;
+    height: 530px;
+    margin-top: 40px;
+}
+.banner13 .pic img{
+    width: 100%;
+    height: 530px;
+    object-fit: cover;
+}
+.banner13 .text{
+    position: absolute;
+    top: 115px;
+    left: 990px;
+}
+.banner13 .text h1{
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+    max-width: 153px;
+    line-height: 2
+}
+.banner13 .text button{
+    background-color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+.banner13 .text button:hover{
+    background-color: red;
+    color: white;
+}
+
+.banner14{
+    width: 100%;
+    float: left;
+    background-color: #fef8f8;
+    font-family: "Jost", serif;
+    padding: 0px 30px;
+    text-align: center;
+}
+.banner14 .boxs{
+    width: 50%;
+    float: left;
+    padding: 79px 0px
+}
+.banner14 .boxs .box{
+    width: 100%;
+    float: left;
+}
+.banner14 .boxs .box .pic{
+    width: 100%;
+    float: left;
+}
+.banner14 .boxs .box .pic img{
+    width: 100%;
+}
+.banner14 .boxs .box .text{
+    width: 100%;
+    float: left;
+    padding: 50px 90px;
+}
+.banner14 .boxs .box .text h1{
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.banner14 .boxs .box .text h2{
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.banner14 .boxs .box .text p{
+    color: #595959;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 2;
+}
+.banner14 .boxs .box .text button{
+    background-color: #f3f3f3;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 2px 2px 3px gray;
+    margin-top: 30px;
+}
+.banner14 .boxs .box .text button:hover{
+    background-color: red;
+    color: white;
+}
+button{
+    cursor: pointer;
+}

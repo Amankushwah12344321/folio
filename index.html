@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preview - Bootstrap Themes</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .header.stickyheader {
+
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #ffffffc9;
+            box-shadow: 0 0 5px #000;
+            backdrop-filter: blur(6px);
+        }
+
+        .option [aria-expanded="true"] i {
+            color: #5f41fb;
+            transform: rotate(180deg);
+        }
+
+        .header {
+            z-index: 99999;
+            position: relative;
+        }
+
+        .header img {
+            width: 110px;
+        }
+
+        .header li.nav-item:hover {
+            background-color: #5f41fb14;
+            border-radius: 10px;
+        }
+
+        .btn:focus {
+            box-shadow: none;
+            background-color: #5f41fb14;
+        }
+
+        .header .navbar-expand-lg .navbar-nav {
+            gap: 20px;
+        }
+
+        .header .dropdown .btn:not(:disabled):not(.disabled) {
+            cursor: pointer;
+            color: black;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .header .dropdown .btn:not(:disabled):not(.disabled):hover {
+            color: #6d54fb;
+        }
+
+        .header .navbar-light .navbar-nav .nav-link {
+            cursor: pointer;
+            color: black;
+            font-size: 18px;
+            font-weight: 500
+        }
+
+        .header .navbar-light .navbar-nav .nav-link:hover {
+            color: #6d54fb;
+        }
+
+        .header .navbar-expand-lg .navbar-collapse {
+            justify-content: center;
+        }
+
+        .header .btn:not(:disabled):not(.disabled) {
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+            width: 100px;
+            height: 38px;
+        }
+
+        .header i.fa.fa-calendar {
+            margin-right: 8px;
+        }
+
+        .header .call .btn:not(:disabled):not(.disabled) {
+            color: white;
+            font-size: 15px;
+            font-weight: 500;
+            width: 160px;
+            height: 40px;
+            line-height: 2;
+            background-color: black;
+        }
+
+        .header .call {
+            display: flex !important;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header .navbar-light .navbar-toggler {
+            margin-left: 186px;
+        }
+
+        .header .navbar-expand-lg .navbar-nav {
+            display: contents;
+        }
+
+        .banner .col-8 button {
+            background: linear-gradient(341deg, rgba(126, 57, 248, 1) 0%, rgba(104, 59, 239, 1) 50%, rgba(88, 61, 232, 1) 100%);
+        }
+
+        .banner ul li {
+            list-style: none;
+            margin-right: -0.8rem;
+        }
+
+        .banner ul li img {
+            width: 50px;
+        }
+
+        .banner {
+            position: relative;
+        }
+
+        .banner h1 span {
+            color: #6d54fb;
+        }
+
+        .coding {
+            background-color: #ebeeff;
+            margin-top: 150px;
+            width: 100%;
+            float: left;
+        }
+
+        .codingimg11 {
+            position: static;
+            backdrop-filter: blur(5px);
+            box-shadow: 0px 0px 10px #e3dada;
+            border-radius: 20px;
+            margin-top: -100px;
+
+        }
+
+        .coding ul {
+            gap: 20px;
+            position: absolute;
+            top: 389px;
+            left: 183px;
+        }
+
+        .coding li {
+            background: red;
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+            text-align: center;
+            font-size: 24px;
+            list-style: none;
+        }
+
+        .footer h6 {
+            font-size: 1.380rem;
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+
+        }
+
+        .footer {
+            background-color: #141727;
+            padding: 30px;
+            padding-top: 250px;
+            width: 100%;
+            float: left;
+        }
+
+        .footer li {
+            line-height: 32px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .footer p {
+            color: #c4c5c7;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .names {
+            width: 100%;
+            float: left;
+            background-color: #ebeeff !important;
+        }
+
+        .names .image {
+            width: 250px;
+            display: inline-block;
+            height: 150px;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .box {
+            width: 100%;
+            float: left;
+            margin-top: 70px;
+            background-color: #ebeeff;
+        }
+
+        .footer ul {
+            gap: 30px;
+        }
+
+        .banner ul {
+            margin-left: -38px;
+            font-size: 16px;
+            line-height: 25px;
+            font-weight: 700;
+        }
+
+        .box h6 {
+            font-size: 35px;
+            font-weight: 500;
+            color: black;
+        }
+
+        .box i {
+            margin-right: 6px;
+        }
+
+        .box img.mt-4 {
+
+            width: 4.5rem;
+            height: 4.5rem;
+            line-height: 4.5rem;
+            text-align: center;
+            font-size: 1.9rem;
+            background: #ebeeff;
+            border-radius: 100%;
+        }
+
+        .box h3 {
+            padding: 8px 20px;
+            text-align: center;
+            font-size: 15px;
+            position: absolute;
+            top: -17px;
+            left: 125px;
+            border-radius: 10px;
+        }
+
+        .box h1 {
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            line-height: 1.25;
+            font-size: 1.375rem;
+            margin-bottom: 10px;
+        }
+
+        .box h6 {
+            font-size: 43px;
+            font-weight: 600;
+            color: black;
+            font-weight: 700;
+
+        }
+
+        .box p {
+            color: #655e87;
+            font-weight: 500;
+            line-height: 25px;
+        }
+
+        .future {
+            background-color: #ebeeff;
+            width: 100%;
+            float: left;
+        }
+
+        .future .learn a {
+            background: linear-gradient(341deg, rgba(126, 57, 248, 1) 0%, rgba(104, 59, 239, 1) 50%, rgba(88, 61, 232, 1) 100%);
+            color: white;
+            padding: 13px 25px;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .future h1 {
+            font-size: 50px;
+            font-weight: 700;
+            max-width: 450px;
+        }
+
+        .future img {
+            border-radius: 30px !important;
+        }
+
+        .future .position-absolute img {
+            border-radius: 30px !important;
+            filter: blur(5px);
+        }
+
+        .expert {
+            background-color: #ebeeff;
+            text-align: center;
+            padding-bottom: 50px;
+            padding-top: 100px;
+            width: 100%;
+            float: left;
+        }
+
+        .expert .card {
+            border-radius: 1.25rem;
+            position: relative;
+        }
+
+        .expert .card:hover {
+            box-shadow: 0px 0px 10px #00000040;
+        }
+
+        .expert .card:hover .icon {
+            top: -20px;
+        }
+
+        .expert .card .icon {
+            background: hotpink;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            position: absolute;
+            top: -30px;
+            transition: 0.3s;
+        }
+
+        .expert .card-footer {
+            padding: .75rem 1.25rem;
+            background-color: white;
+            border-top: none !important;
+            border-radius: 1.25rem;
+        }
+
+        .step {
+            width: 100%;
+            float: left;
+            position: relative;
+            margin-bottom: 450px;
+            background-color: #141727;
+        }
+
+        video {
+            width: 89%;
+            position: absolute;
+            z-index: 9999;
+            float: left;
+            top: 295px;
+            left: 76px;
+            background-color: #ebeeff;
+        }
+
+        .banner .row h1 {
+            font-size: 65px;
+            max-width: 530px;
+            height: 230px;
+        }
+
+        .banner .row button {
+            background: linear-gradient(341deg, rgba(126, 57, 248, 1) 0%, rgba(104, 59, 239, 1) 50%, rgba(88, 61, 232, 1) 100%);
+        }
+
+        .option {
+            width: 100%;
+            float: left;
+            background-color: #ebeeff;
+            text-align: center;
+            padding-bottom: 50px;
+            padding-top: 100px;
+        }
+
+        .option .card {
+            width: 60%;
+            float: left;
+            margin-top: 30px;
+            border: none;
+            border-radius: 10px;
+        }
+
+        .option h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .option .btn:focus {
+            box-shadow: none;
+            background-color: #f7f7f7;
+        }
+
+        .option .btn-link {
+            color: black;
+            font-size: 21px;
+            font-weight: 500;
+
+        }
+
+        .option .btn-link:hover {
+            text-decoration: #f7f7f7;
+        }
+
+        .option .card-header {
+            padding: 1.7rem 1.25rem;
+            background-color: rgba(0, 0, 0, .03);
+        }
+
+        .option .card-header i {
+            font-size: 30px;
+            float: right;
+        }
+
+        .option .accordion {
+            display: ruby;
+        }
+
+        .slider .row {
+            gap: 40px;
+        }
+
+        .slider h1 {
+            font-size: 1.1rem;
+        }
+
+        .col-4 {
+            border-radius: 20px;
+        }
+
+        .shilk {
+            gap: 15px;
+        }
+
+        .shilk img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+        }
+
+        .slider p {
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        .slider span {
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .slider h3 {
+            font-size: 45px;
+            font-weight: 700;
+        }
+
+        .slider {
+            width: 100%;
+            float: left;
+            background-color: white;
+            position: relative;
+        }
+
+        .stay {
+            width: 100%;
+            float: left;
+            background-color: #ebeeff;
+            margin-bottom: -200px;
+            overflow: hidden;
+        }
+
+
+
+        @media screen and (max-width:576px) {
+            .banner .row p {
+                width: 95% !important;
+                background-color: #ebeeff;
+                font-size: 18px;
+                font-weight: 500;
+            }
+
+            .banner .row h1 {
+                font-size: 45px !important;
+                height: 150px;
+            }
+
+            .coding ul {
+                top: 410px;
+                left: 110px;
+                display: flex;
+            }
+
+            .future h1 {
+                font-size: 30px;
+                font-weight: 500;
+                max-width: 450px;
+            }
+
+            .box h6 {
+                font-size: 30px;
+                font-weight: 700;
+            }
+
+            .box p {
+                color: #655e87;
+                font-weight: 400;
+                line-height: 25px;
+                font-size: 17px;
+            }
+
+            .box h3 {
+                left: 130px;
+            }
+
+            .footer .rrr {
+                gap: 30px;
+                display: flex;
+                padding-left: 0;
+            }
+
+            .expert .card .icon {
+                left: 162px;
+            }
+
+            .expert .card {
+                margin-top: 60px;
+            }
+
+            .step video {
+                top: 344px;
+                left: 27px;
+            }
+
+            .step {
+                margin-bottom: 20px;
+            }
+
+            .option .card {
+                width: 100%;
+            }
+
+            .box {
+                margin-top: -50px;
+            }
+        }
+
+
+        .darkmode * {
+            background-color: black !important;
+            color: #fff !important;
+        }
+
+        .darkmode img {
+            border: 2px solid white !important;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header stickyheader">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light ">
+                <img src="images/logo (1).svg" alt="">
+                <button class="navbar-toggler" type="button" data-toggle="collapse"
+                    data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item active">
+                            <div class="dropdown">
+                                <a class="btn dropdown-toggle" href="#" role="button" data-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Demos
+                                </a>
+
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Action</a>
+                                    <a class="dropdown-item" href="#">Another action</a>
+                                    <a class="dropdown-item" href="#">Something else here</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <div class="dropdown">
+                                <a class="btn dropdown-toggle" href="#" role="button" data-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Pages
+                                </a>
+
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Action</a>
+                                    <a class="dropdown-item" href="#">Another action</a>
+                                    <a class="dropdown-item" href="#">Something else here</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <div class="dropdown">
+                                <a class="btn dropdown-toggle" href="#" role="button" data-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Doc
+                                </a>
+
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Action</a>
+                                    <a class="dropdown-item" href="#">Another action</a>
+                                    <a class="dropdown-item" href="#">Something else here</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link">Contact </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="call ">
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        class="d-none d-md-block bi bi-circle-half theme-icon-active fill-mode fa-fw"
+                        viewBox="0 0 16 16">
+                        <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path>
+                        <use href="#"></use>
+                    </svg>
+
+                    <button class="btn d-none d-md-block" type="submit"><i class="fa fa-calendar"
+                            aria-hidden="true"></i>Schedule a call</button>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div class="container">
+            <div class="row">
+                <div class="col-dm-8 col-sm-12 mdm-t-5 mt-sm-0">
+                    <p class="p-2 rounded pl-3 mt-5 " style="width: 450px; background-color: #ebeeff;"><span
+                            class="badge badge-dark">New</span> Maximize productivity with
+                        next-generation software</p>
+                    <h1 class="">Creating software solutions for your
+                        <span> <span class="txt-rotate " data-period="2000"
+                                data-rotate='[ "agency|", "business|", "startup|" ]'></span>
+                        </span>
+                    </h1>
+
+                    <div class="banner-buttom d-md-flex">
+                        <button class="btn btn-primary border-0 py-md-3 px-md-4 mt-5 mb-3 mr-4" style="font-size: 19px;"
+                            type="submit">Explore our
+                            work</button>
+                        <div class="banner-photos d-flex align-items-center">
+                            <ul class="d-flex mt-md-5">
+                                <li><img class="rounded-circle" src="images/02.jpg" alt=""></li>
+                                <li><img class="rounded-circle" src="images/05.jpg" alt=""></li>
+                                <li><img class="rounded-circle" src="images/10.jpg" alt=""></li>
+                                <li><img class="rounded-circle" src="images/09.jpg" alt=""></li>
+                            </ul>
+                            <p class="ml-4 mt-md-5 pt-2m bg-white">15K+ happy clients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pic" style="position:absolute; top:-140px; right: 0;">
+                    <img class="d-none d-md-block" src="images/07.png" class="w-100" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="coding">
+        <div class="container">
+            <div class="row px-3 py-5 codingimg11">
+                <div class="col-md-5 col-sm-12 w-100">
+                    <img class="ml-md-5 w-100 rounded" src="images/02 (1).jpg" style="height: 470px; object-fit: cover;"
+                        alt="">
+                    <ul class="d-md-flex justify-content- align-items-center list-unstyled d-flex g-2">
+
+                        <li><a class="text-light " href="#"><i class="fa fa-bell-slash-o" aria-hidden="true"></i></a>
+                        </li>
+                        <li><a class="text-light " href="#"> <i class="fa fa-video-camera" aria-hidden="true"></i></a>
+                        </li>
+                        <li> <a class="text-dark " href="#"> <i class="fa fa-volume-control-phone"
+                                    aria-hidden="true"></i></a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="col-md-7 d-none d-md-block w-100">
+                    <img src="images/code.jpg"
+                        style="width: 100%; height: 470px; object-fit: cover; margin-right: -10px;" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="names d-none d-md-block pt-4">
+        <div class="container">
+            <marquee direction="left" scrollamount="3">
+                <div class="image">
+                    <img class="mt-5" src="images/05 (1).svg">
+                </div>
+                <div class="image">
+                    <img class="mt-5" src="images/02.svg">
+                </div>
+                <div class="image">
+                    <img class="mt-5" src="images/08.svg">
+                </div>
+                <div class="image">
+                    <img class="mt-5" src="images/06.svg">
+                </div>
+                <div class="image">
+                    <img class="mt-5" src="images/07.svg">
+                </div>
+                <div class="image">
+                    <img class="mt-5" src="images/03.svg">
+                </div>
+            </marquee>
+        </div>
+    </div>
+
+    <div class="future">
+        <div class="container">
+            <div class="position-relative row align-items-center flex-column-reverse flex-md-row">
+                <div class="col-sm-12 col-lg-6">
+
+                    <h1 class=" mt-5">
+                        Leading the future
+                        of software
+                        innovation
+                    </h1>
+
+                    <p class="font-weight-normal text-secondary mt-3">
+                        Our expert team is dedicated to understanding your<br> unique needs and delivering solutions
+                        that exceed<br> expectations.
+                    </p>
+                    <ul class="mt-2 pl-0">
+                        <li style="list-style: none; font-size: 17px; font-weight: 500;"> <i
+                                class="mr-2 fa fa-check-circle-o" aria-hidden="true"></i>
+                            Collaborative approach</li>
+                        <li style="list-style: none; font-size: 17px; font-weight: 500;"> <i
+                                class="mr-2 fa fa-check-circle-o" aria-hidden="true"></i>
+                            Agile development methodology</li>
+                        <li style="list-style: none; font-size: 17px; font-weight: 500;"> <i
+                                class="mr-2 fa fa-check-circle-o" aria-hidden="true"></i>
+                            Data security and compliance</li>
+
+                    </ul>
+
+
+                    <div class="learn">
+                        <a href="#" class="btn">
+                            Learn more
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="col-sm-12 col-lg-6">
+                    <img class="w-100 rounded mt-5" src="images/04.jpg">
+                    <div class="position-absolute d-none d-sm-block" style="    top: 238px; left: -99px;">
+                        <img src="images/08.png" class="blur-1 z-index-9 position-relative" alt="shape decoration">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="expert">
+        <div class="container">
+            <h1 class="mb-5">Our expert services</h1>
+            <div class="card-deck">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 my-sm-0 col-xl-4">
+                        <div class="card d-flex align-items-center">
+                            <div class="icon">
+                                <svg style="    margin-top: 7px; width: 45px; height: 45px; color: white;" width="35"
+                                    height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22.5587 22.5601C22.1315 22.9872 22.1315 23.6797 22.5587 24.1068C22.9858 24.534 23.6782 24.534 24.1054 24.1068L22.5587 22.5601ZM29.1654 17.5001L29.9387 18.2735C30.1439 18.0684 30.2591 17.7902 30.2591 17.5001C30.2591 17.2101 30.1439 16.9318 29.9387 16.7268L29.1654 17.5001ZM24.1054 10.8934C23.6782 10.4663 22.9858 10.4663 22.5587 10.8934C22.1315 11.3205 22.1315 12.0131 22.5587 12.4402L24.1054 10.8934ZM12.4388 12.4402C12.8659 12.0131 12.8659 11.3205 12.4388 10.8934C12.0116 10.4663 11.3191 10.4663 10.892 10.8934L12.4388 12.4402ZM5.83203 17.5001L5.05863 16.7268C4.85352 16.9318 4.73828 17.2101 4.73828 17.5001C4.73828 17.7902 4.85352 18.0684 5.05863 18.2735L5.83203 17.5001ZM10.892 24.1068C11.3191 24.534 12.0116 24.534 12.4388 24.1068C12.8659 23.6797 12.8659 22.9872 12.4388 22.5601L10.892 24.1068ZM13.5304 27.408C13.3644 27.9887 13.7007 28.5941 14.2816 28.7601C14.8623 28.926 15.4677 28.5897 15.6336 28.0089L13.5304 27.408ZM21.467 7.59226C21.6329 7.01144 21.2966 6.40607 20.7158 6.24012C20.1351 6.07416 19.5297 6.41049 19.3638 6.99131L21.467 7.59226ZM24.1054 24.1068L29.9387 18.2735L28.392 16.7268L22.5587 22.5601L24.1054 24.1068ZM29.9387 16.7268L24.1054 10.8934L22.5587 12.4402L28.392 18.2735L29.9387 16.7268ZM10.892 10.8934L5.05863 16.7268L6.60543 18.2735L12.4388 12.4402L10.892 10.8934ZM5.05863 18.2735L10.892 24.1068L12.4388 22.5601L6.60543 16.7268L5.05863 18.2735ZM15.6336 28.0089L21.467 7.59226L19.3638 6.99131L13.5304 27.408L15.6336 28.0089Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <div class="card-body mt-5">
+                                <h5 class="card-title">Software development</h5>
+                                <p class="card-text">Transform your unique ideas into reality with our services.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#">Read more <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 my-sm-5 col-xl-4">
+                        <div class="card d-flex align-items-center">
+                            <div class="icon" style=" background: blue;">
+                                <svg style="   margin-top: 7px; width: 45px; height: 45px; color: white;" width="35"
+                                    height="35" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M8.99982 16.6666C7.03588 17.5593 6.0539 18.0056 5.66258 18.5624C5.05648 19.4249 5.05648 20.5749 5.66258 21.4374C6.0539 21.9943 7.03588 22.4406 8.99982 23.3333M8.99982 16.6666C7.03588 15.7739 6.0539 15.3276 5.66258 14.7707C5.05648 13.9083 5.05648 12.7583 5.66258 11.8958C6.0539 11.339 7.03588 10.8926 8.99982 9.99994L18.1376 5.84636C18.951 5.47673 19.3575 5.29189 19.7868 5.25519C19.9285 5.24306 20.0711 5.24306 20.2128 5.25519C20.6421 5.29189 21.0486 5.47673 21.862 5.84636L30.9998 9.99994C32.9638 10.8926 33.9457 11.339 34.337 11.8958C34.9432 12.7583 34.9432 13.9083 34.337 14.7707C33.9457 15.3276 32.9638 15.7739 30.9998 16.6666M8.99982 16.6666L18.1376 20.8203C18.951 21.1898 19.3575 21.3746 19.7868 21.4114C19.9285 21.4234 20.0711 21.4234 20.2128 21.4114C20.6421 21.3746 21.0486 21.1898 21.862 20.8203L30.9998 16.6666M8.99982 23.3333C7.03588 24.2259 6.0539 24.6723 5.66258 25.2291C5.05648 26.0916 5.05648 27.2416 5.66258 28.1041C6.0539 28.6609 7.03588 29.1073 8.99982 29.9999L18.1376 34.1536C18.951 34.5231 19.3575 34.7079 19.7868 34.7448C19.9285 34.7568 20.0711 34.7568 20.2128 34.7448C20.6421 34.7079 21.0486 34.5231 21.862 34.1536L30.9998 29.9999C32.9638 29.1073 33.9457 28.6609 34.337 28.1041C34.9432 27.2416 34.9432 26.0916 34.337 25.2291C33.9457 24.6723 32.9638 24.2259 30.9998 23.3333M8.99982 23.3333L18.1376 27.4869C18.951 27.8564 19.3575 28.0413 19.7868 28.0781C19.9285 28.0901 20.0711 28.0901 20.2128 28.0781C20.6421 28.0413 21.0486 27.8564 21.862 27.4869L30.9998 23.3333M30.9998 16.6666C32.9638 17.5593 33.9457 18.0056 34.337 18.5624C34.9432 19.4249 34.9432 20.5749 34.337 21.4374C33.9457 21.9943 32.9638 22.4406 30.9998 23.3333"
+                                        stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="card-body mt-5">
+                                <h5 class="card-title">Consultancy & Strategy</h5>
+                                <p class="card-text"> Our experienced consultants work closely with you to assess.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#">Read more <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 my-sm-0 col-xl-4">
+                        <div class="card d-flex align-items-center">
+                            <div class="icon" style=" background: gold;">
+                                <svg style="  margin-top: 7px; width: 45px; height: 45px; color: white;" width="40"
+                                    height="40" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M16.9076 8.95361L11.4613 10.3868C10.8209 10.5554 10.5007 10.6396 10.2575 10.8362C10.1776 10.9008 10.1047 10.9737 10.0401 11.0536C9.84355 11.2968 9.75929 11.617 9.59077 12.2574L6.51585 23.9421C5.73018 26.9276 5.33735 28.4204 5.95407 29.3682C6.14829 29.6667 6.40282 29.9212 6.7013 30.1154C7.64911 30.7322 9.14189 30.3393 12.1274 29.5536L23.8121 26.4787C24.4525 26.3102 24.7727 26.2259 25.0159 26.0294C25.0958 25.9648 25.1687 25.8919 25.2333 25.812C25.4299 25.5688 25.5141 25.2486 25.6827 24.6082L27.1159 19.1619M16.9076 8.95361L27.1159 19.1619M16.9076 8.95361L19.4264 6.43477C20.1997 5.66143 20.5864 5.27475 21.0544 5.20063C21.2056 5.17669 21.3595 5.17669 21.5107 5.20063C21.9787 5.27475 22.3654 5.66143 23.1387 6.43477L29.6347 12.9308C30.4081 13.7041 30.7947 14.0908 30.8689 14.5588C30.8928 14.71 30.8928 14.8639 30.8689 15.0151C30.7947 15.4831 30.4081 15.8698 29.6347 16.6431L27.1159 19.1619"
+                                        stroke="currentColor" stroke-width="2.1875" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                    <path
+                                        d="M14.9023 21.1742C13.8452 20.1171 13.8452 18.4032 14.9023 17.3461C15.9595 16.2889 17.6734 16.2889 18.7305 17.3461C19.7876 18.4032 19.7876 20.1171 18.7305 21.1742C17.6734 22.2313 15.9595 22.2313 14.9023 21.1742ZM14.9023 21.1742L11.0742 25.0023"
+                                        stroke="currentColor" stroke-width="2.1875" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </svg>
+                            </div>
+                            <div class="card-body mt-5">
+                                <h5 class="card-title">UX/UI design</h5>
+                                <p class="card-text">Talented designers combine creativity with user-centric design.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a href="#">Read more <i class="fa fa-long-arrow-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="step">
+        <div class="container">
+            <div class="main">
+                <h1 class="text-white"
+                    style=" font-size: 50px; max-width: 620px; padding-bottom: 20pc; padding-top: 100px;">Mastering
+                    every step of our methodo </h1>
+            </div>
+
+            <video style=" border-radius: 20px;" controls>
+                <!-- <source src="images/VID-20201223-WA0041.mp4" type="video/mp4">
+                <source src="movie.ogg" type="video/ogg"> -->
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/NZtm62mOqT4?si=j6Za-VRyzkUucd_C"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </video>
+        </div>
+    </div>
+
+    <div class="slider">
+        <div class="blue" style="position: absolute; top: 212px;">
+            <img style="    width: 400px;" src="images/10 (1).png" alt="">
+        </div>
+        <div class="container">
+            <h3 class="mt-4 mb-5">What our clients<br> say</h3>
+            <div class="row flex-nowrap overflow-auto align-items-center mb-4 mb-md-5">
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Their team went above and beyond to understand our needs and
+                        deliver a
+                        solution that exceeded our expectations. They demonstrated throughout the process was truly
+                        impressive..</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/01.jpg">
+                        <p class="">Louis Ferguson<br>
+                            <span>Web Developer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Was out laughter raptures returned outweigh. Luckily cheered
+                        colonel I
+                        do we attack highest enabled. Tried law yet style child. The bore of true of no be deal. Tried
+                        out laughter raptures
+                        law yet style child.</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/09 (1).jpg">
+                        <p class="">Emma Watson<br>
+                            <span>UI/UX designer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Our passion for customer excellence is just one reason why we are
+                        the market leader. We've always worked very hard to give our customers the best excellence is
+                        just one
+                        experience.</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/10 (1).jpg">
+                        <p class="">Louis Ferguson<br>
+                            <span>Product designer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Their team went above and beyond to understand our needs and
+                        deliver a
+                        solution that exceeded our expectations. They demonstrated throughout the process was truly
+                        impressive..</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/01.jpg">
+                        <p class="">Louis Ferguson<br>
+                            <span>Web Developer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Was out laughter raptures returned outweigh. Luckily cheered
+                        colonel I
+                        do we attack highest enabled. Tried law yet style child. The bore of true of no be deal. Tried
+                        out laughter raptures
+                        law yet style child.</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/09 (1).jpg">
+                        <p class="">Emma Watson<br>
+                            <span>UI/UX designer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4 col-12 mb-5"
+                    style="      background-color: #ebeeffb3; border-radius: 15px; backdrop-filter: blur(5px);">
+                    <div class="star" style="    margin: 12px 0">
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                        <i style="color: goldenrod;" class="fa fa-star" aria-hidden="true"></i>
+                    </div>
+                    <p class="font-weight-normal mb-5">Our passion for customer excellence is just one reason why we are
+                        the market leader. We've always worked very hard to give our customers the best excellence is
+                        just one
+                        experience.</p>
+                    <div class="shilk d-flex">
+                        <img class="w-20" src="images/10 (1).jpg">
+                        <p class="">Louis Ferguson<br>
+                            <span>Product designer</span>
+                        </p>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="container">
+            <div class="row mt-5 g-4 align-items-center">
+
+                <div class="col-md-4 col-sm-12  mt-5">
+                    <h6 class="">Find the perfect plan for your business</h6>
+                    <p class="mt-4">Our flexible pricing plans are designed to scale with your business, offering
+                        the features you need to thrive.</p>
+                    <a href="#!" class="card-btn btn w-30 btn-lg btn-primary mt-3">
+                        Compare pricing
+                    </a>
+
+
+                </div>
+
+                <div class="col-md-4 col-sm-12 bg-light mt-5 text-center p-4">
+
+                    <img class="mt-4" src="images/rocket.png">
+                    <h1 class="mt-2"> Basic plan</h1>
+
+                    <sup class="bg-light">$25 </sup>
+                    <h1 class="d-inline-block bg-light">29</h1> <sub>/month</sub>
+
+
+                    <ul class="list-unstyled">
+                        <li class="mt-4" class="mt-4"><i class="fa fa-check-circle text-success"
+                                aria-hidden="true"></i>Customizable features </li>
+
+                        <li class="mt-4"><i class="fa fa-check-circle text-success" aria-hidden="true"></i> 100+
+                            Basic support </li>
+
+                        <li class="mt-4"><i class="fa fa-check-circle text-success" aria-hidden="true"></i>
+                            Monthly updates </li>
+
+                        <li class="mt-4"><i class="fa fa-check-circle text-success" aria-hidden="true"></i>Speedy
+                            Up to 50 Users </li>
+
+
+
+                    </ul>
+
+                    <a href="#!" class="card-btn btn w-100 btn-lg btn-primary mt-3">
+                        Get it now
+                    </a>
+                </div>
+
+                <div class="col-md-4 col-sm-12 bg-primary mt-5 text-center p-4">
+
+                    <h3 class="bg-dark  text-center text-light">Most popular</h3>
+
+                    <img class="mt-4 w-20" src="images/thunder.png">
+                    <h1 class="mt-2"> Standard plan</h1>
+
+                    <sup>$120 </sup>
+                    <h1 class="d-inline-block">29</h1> <sub>/month</sub>
+
+
+                    <ul class="list-unstyled">
+                        <li class="mt-4 text-white"><i class="fa fa-check-circle text-success"
+                                aria-hidden="true"></i>All basic plan features</li>
+
+                        <li class="mt-4 text-white"><i class="fa fa-check-circle text-success" aria-hidden="true"></i>
+                            100+
+                            Priority support </li>
+
+                        <li class="mt-4 text-white"><i class="fa fa-check-circle text-success" aria-hidden="true"></i>
+                            Access to advanced features</li>
+
+                        <li class="mt-4 text-white"><i class="fa fa-check-circle text-success"
+                                aria-hidden="true"></i>Speedy
+                            Up to 100 Users</li>
+
+                        <li class="mt-4 text-white"><i class="fa fa-check-circle text-success"
+                                aria-hidden="true"></i>Speedy
+                            Dedicated account manager</li>
+
+
+
+                    </ul>
+
+                    <a href="#!" class="card-btn btn w-100 btn-lg btn-light mt-3">
+                        Get it now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="option">
+        <div class="container">
+
+            <h1>Got questions? (FAQs)</h1>
+
+            <div class="accordion" id="accordionExample">
+                <div class="card">
+                    <div class="card-header" id="headingOne">
+                        <h2 class="mb-0">
+                            <button class="btn btn-link btn-block text-left" type="button" data-toggle="collapse"
+                                data-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                How do I get started with your service?
+                                <i class="fa fa-chevron-circle-down" aria-hidden="true"></i>
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div id="collapseOne" class="collapse show" aria-labelledby="headingOne"
+                        data-parent="#accordionExample">
+                        <div class="card-body">
+
+                            The first step is to sign up for our service. You can do this by visiting our website and
+                            locating the sign-a or registration button. Click on it and follow the prompts to create
+                            your account.
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header" id="headingTwo">
+                        <h2 class="mb-0">
+                            <button class="btn btn-link btn-block text-left collapsed" type="button"
+                                data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false"
+                                aria-controls="collapseTwo">
+
+                                What payment methods do you accept?
+                                <i class="fa fa-chevron-circle-down" aria-hidden="true"></i>
+
+                            </button>
+                        </h2>
+                    </div>
+                    <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionExample">
+                        <div class="card-body">
+
+                            September how men saw tolerably two behavior arranging. She offices for highest and replied
+                            one venture pasture. Applauded no discovery in newspaper allowance am northward. Frequently
+                            partiality possession resolution at or appearance unaffected me. Engaged its was the evident
+                            pleased husband. Ye goodness felicity do disposal dwelling no. First am plate jokes to began
+                            to cause a scale.
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header" id="headingThree">
+                        <h2 class="mb-0">
+                            <button class="btn btn-link btn-block text-left collapsed" type="button"
+                                data-toggle="collapse" data-target="#collapseThree" aria-expanded="false"
+                                aria-controls="collapseThree">
+                                How can I contact your customer support team?
+                                <i class="fa fa-chevron-circle-down" aria-hidden="true"></i>
+                            </button>
+                        </h2>
+                    </div>
+                    <div id="collapseThree" class="collapse" aria-labelledby="headingThree"
+                        data-parent="#accordionExample">
+                        <div class="card-body">
+
+                            Agencies provide a wide range of services depending on their specialization. Some common
+                            services include advertising campaigns, digital marketing, branding, creative design, media
+                            planning and buying, public relations, talent management, event planning, and market
+                            research.
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header" id="headingThree">
+                        <h2 class="mb-0">
+                            <button class="btn btn-link btn-block text-left collapsed" type="button"
+                                data-toggle="collapse" data-target="#collapseThree" aria-expanded="false"
+                                aria-controls="collapseThree">
+                                Do you offer custom solutions for businesses?
+                                <i class="fa fa-chevron-circle-down" aria-hidden="true"></i>
+                            </button>
+                        </h2>
+                    </div>
+                    <div id="collapseThree" class="collapse" aria-labelledby="headingThree"
+                        data-parent="#accordionExample">
+                        <div class="card-body">
+
+                            When selecting an agency, consider your specific requirements, budget, and the agency's
+                            expertise and track record in your industry. Research their portfolio, client testimonials,
+                            and case studies to gauge their capabilities. It's also important to meet with the agency to
+                            assess their communication style and ensure they align with your goals.
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="stay pt-0 pb-5 mb-n8">
+        <div class="container z-index-9 position-relative">
+            <div class="row g-5">
+
+                <div class="col-xl-6 mt-5">
+                    <div class="card h-100" style="background-color: #5f41fb; border-radius: 20px;
+">
+
+
+                        <div class="position-absolute bottom-0 end-0 me-n6 mb-n5 d-none d-sm-block">
+                            <img style="margin-left: 250px; width: 65%;" src="images/rocket-02.png" alt="rocket image">
+                        </div>
+
+
+                        <div class="row align-items-center h-100 p-3 p-sm-4">
+
+                            <div class="col-sm-8 d-flex h-100">
+                                <div class="card-body d-flex flex-column text-white">
+                                    <h4 class="mb-5 text-white">Stay connected with us</h4>
+
+                                    <div class="mt-auto">
+                                        <form class="input-group mb-2">
+                                            <input class="form-control form-control-sm rounded border me-3" type="email"
+                                                placeholder="Enter your email">
+                                            <button type="button" class="btn btn-sm btn-dark px-3 rounded-2 mb-0"><i
+                                                    class="fa fa-paper-plane-o" aria-hidden="true"></i></button>
+                                        </form>
+                                        <p class="small mb-0">✌️ No Spam — We Promise!</p>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-xl-6 mt-5">
+                    <div class="card bg-primary-grad h-100 overflow-hidden"
+                        style="    background: linear-gradient(180deg, #543DE7 0%, #7F39F8 100%); border-radius: 20px;">
+
+                        <div class="position-absolute end-0 top-0 me-n8 d-none d-sm-block">
+                            <img style="margin-left: 200px;" src="images/person-laptop.png" alt="">
+                        </div>
+
+                        <div class="row align-items-center p-3 p-sm-4">
+                            <div class="col-sm-8">
+                                <div class="card-body text-white">
+                                    <p>Apply to work with us</p>
+                                    <h4 class="mb-5 text-white">Explore Career Opportunities</h4>
+                                    <a class="btn btn-sm btn-dark icon-link icon-link-hover" href="career.html">View
+                                        open positions<i class="fa fa-long-arrow-right" aria-hidden="true"></i> </a>
+                                    <p class="small mb-0">3 jobs are available</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-6 col-sm-12">
+                    <img class="w-15" src="images/logo-light.svg">
+                    <p class="text-light mt-5 my-5 my-lg-4">A Bootstrap theme that's both stylish and<br>
+                        functional, perfect for any type of technology <br>
+                        or corporate website.</p>
+                    <ul class="rrr d-md-flex justify-content- align-items-center list-unstyled ">
+
+                        <li><a class="text-light btn btn-xs btn-icon btn-secondary" href="#"> <i
+                                    class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+                        <li><a class="text-light btn btn-xs btn-icon btn-secondary" href="#"> <i class="fa fa-instagram"
+                                    aria-hidden="true"></i></a></li>
+                        <li><a class="text-light btn btn-xs btn-icon btn-secondary" href="#"> <i class="fa fa-times"
+                                    aria-hidden="true"></i></a></li>
+                        <li><a class="text-light btn btn-xs btn-icon btn-secondary" href="#"> <i class="fa fa-linkedin"
+                                    aria-hidden="true"></i></a></li>
+
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3 ">
+                    <h6 class="text-light mb-5 mb-sm-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a class="text-decoration-none text-light" href="#">About us</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Contact us</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Career </a>
+                            <span class="badge bg-primary ms-2">2 jobs</span>
+                        </li>
+                        <li><a class="text-decoration-none text-light" href="#">Career detail</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Become a partner</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h6 class="text-light mb-5 mb-sm-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a class="text-decoration-none text-light" href="#">Case studies</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Pricing </a>
+                            <span class="badge bg-success ms-2">New</span>
+                        </li>
+                        <span class="badge bg-success ms-2">New</span>
+                        <li><a class="text-decoration-none text-light" href="#">Blogs</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Blog detail</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Success stories</a></li>
+                        <i class="bi bi-box-arrow-up-right small ms-2"></i>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="center d-md-flex justify-content-space-around align-items-center  text-lg-start py-4">
+                <div class="col-md-6 col-sm-12">
+                    <p>Copyrights ©2024 Folio. Build by Webestica.</p>
+                </div>
+                <div class="col-md-6 col-sm-12">
+                    <ul class="d-flex justify-content- align-items-center list-unstyled ">
+                        <li><a class="text-decoration-none text-light" href="#">Privacy policy</a></li>
+                        <li><a class="text-decoration-none text-light" href="#">Terms & conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="js/jquery-3.7.1.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            $(window).scroll(function () {
+                if ($(document).scrollTop() > 200) {
+                    $(".header").addClass("stickyheader");
+                } else {
+                    $(".header").removeClass("stickyheader");
+                }
+            });
+        });
+    </script>
+
+    <script>
+        $(".call").click(function () {
+            $("body").toggleClass("darkmode");
+        }); 
+    </script>
+
+    <script>
+        var TxtRotate = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = '';
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtRotate.prototype.tick = function () {
+            var i = this.loopNum % this.toRotate.length;
+            var fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = '<span class="wrap">' + this.txt + '</span>';
+
+            var that = this;
+            var delta = 500 - Math.random() * 100;
+
+            if (this.isDeleting) { delta /= 2; }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === '') {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 500;
+            }
+
+            setTimeout(function () {
+                that.tick();
+            }, delta);
+        };
+
+        window.onload = function () {
+            var elements = document.getElementsByClassName('txt-rotate');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-rotate');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtRotate(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            // INJECT CSS
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".txt-rotate > .wrap { border-right: 0.08em solid #666 }";
+            document.body.appendChild(css);
+        };
+    </script>
+
+    <script>
+        var TxtRotate = function (el, toRotate, period) {
+            this.toRotate = toRotate;
+            this.el = el;
+            this.loopNum = 0;
+            this.period = parseInt(period, 10) || 2000;
+            this.txt = '';
+            this.tick();
+            this.isDeleting = false;
+        };
+
+        TxtRotate.prototype.tick = function () {
+            var i = this.loopNum % this.toRotate.length;
+            var fullTxt = this.toRotate[i];
+
+            if (this.isDeleting) {
+                this.txt = fullTxt.substring(0, this.txt.length - 1);
+            } else {
+                this.txt = fullTxt.substring(0, this.txt.length + 1);
+            }
+
+            this.el.innerHTML = '<span class="wrap">' + this.txt + '</span>';
+
+            var that = this;
+            var delta = 300 - Math.random() * 100;
+
+            if (this.isDeleting) { delta /= 2; }
+
+            if (!this.isDeleting && this.txt === fullTxt) {
+                delta = this.period;
+                this.isDeleting = true;
+            } else if (this.isDeleting && this.txt === '') {
+                this.isDeleting = false;
+                this.loopNum++;
+                delta = 500;
+            }
+
+            setTimeout(function () {
+                that.tick();
+            }, delta);
+        };
+
+        window.onload = function () {
+            var elements = document.getElementsByClassName('txt-rotate');
+            for (var i = 0; i < elements.length; i++) {
+                var toRotate = elements[i].getAttribute('data-rotate');
+                var period = elements[i].getAttribute('data-period');
+                if (toRotate) {
+                    new TxtRotate(elements[i], JSON.parse(toRotate), period);
+                }
+            }
+            // INJECT CSS
+            var css = document.createElement("style");
+            css.type = "text/css";
+            css.innerHTML = ".txt-rotate > .wrap { border-right: 0.08em solid #666 }";
+            document.body.appendChild(css);
+        };
+    </script>
+
+</body>
+
+</html>
